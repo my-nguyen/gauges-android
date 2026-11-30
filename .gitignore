@@ -22,3 +22,16 @@ out
 .gradle
 build
 local.properties
+.gradle/
+.kotlin/
+build/
+/captures
+.externalNativeBuild
+.cxx
+.idea/
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+.env
+.env.*
